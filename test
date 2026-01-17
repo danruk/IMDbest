@@ -1,0 +1,9 @@
+Backend (terminal 1):
+  cd /Users/rukundodan/Documents/GitHub/IMDbest
+  source backend/.venv/bin/activate
+  uvicorn backend.main:app --reload --reload-dir backend
+
+Frontend (terminal 2):
+  cd /Users/rukundodan/Documents/GitHub/IMDbest/frontend
+  npm install
+  npm run dev

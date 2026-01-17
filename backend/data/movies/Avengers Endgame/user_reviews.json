@@ -99,15 +99,6 @@
       "downvotes": 0,
       "created_at": "24 April 2019",
       "updated_at": "24 April 2019"
-    },
-    "Alice": {
-      "user_id": "Alice",
-      "rating": 5.0,
-      "review_text": "fake",
-      "upvotes": 0,
-      "downvotes": 0,
-      "created_at": "2026-01-16T23:58:54.124136+00:00",
-      "updated_at": "2026-01-16T23:58:54.124136+00:00"
     }
   }
 }
