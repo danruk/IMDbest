@@ -128,14 +128,14 @@ You can run the backend inside Docker. The provided `docker-compose.yml` targets
 
 ## 7. Useful commands
 
-| Task                               | Command(s)                                                                 |
-|------------------------------------|-----------------------------------------------------------------------------|
-| Run backend with hot reload        | `uvicorn backend.main:app --reload`                                        |
-| Run backend via Docker             | `docker compose up --build backend`                                        |
-| Install frontend dependencies      | `cd frontend && npm install`                                               |
-| Run frontend dev server            | `cd frontend && npm run dev`                                               |
-| Run backend unit tests (example)   | `source backend/.venv/bin/activate && pytest`                              |
-| Lint frontend                      | `cd frontend && npm run lint` (if configured)                              |
+| Task                             | Command(s)                                    |
+| -------------------------------- | --------------------------------------------- |
+| Run backend with hot reload      | `uvicorn backend.main:app --reload`           |
+| Run backend via Docker           | `docker compose up --build backend`           |
+| Install frontend dependencies    | `cd frontend && npm install`                  |
+| Run frontend dev server          | `cd frontend && npm run dev`                  |
+| Run backend unit tests (example) | `source backend/.venv/bin/activate && pytest` |
+| Lint frontend                    | `cd frontend && npm run lint` (if configured) |
 
 ---
 
@@ -143,12 +143,60 @@ You can run the backend inside Docker. The provided `docker-compose.yml` targets
 
 Use these logins to explore the app quickly. All passwords are `password`.
 
-| Role  | Email              |
-|-------|--------------------|
-| Admin | `admin@demo.com`   |
-| User  | `elon@demo.com`    |
-| User  | `trump@demo.com`   |
-| User  | `messi@demo.com`   |
+| Role  | Email            |
+| ----- | ---------------- |
+| Admin | `admin@demo.com` |
+| User  | `elon@demo.com`  |
+| User  | `trump@demo.com` |
+| User  | `messi@demo.com` |
+
+---
+
+## 8. UI walkthrough (screenshots)
+
+Follow this flow after you start both servers. The screenshots below show what you should see at each step.
+
+1. **Sign in** using a demo account (email + `password`).
+
+   ![Sign-in screen](docs/screenshots/sign-in.png)
+
+2. **Use the sidebar** to move between Dashboard, Watchlist, Admin (if logged in as admin), and Docs.
+
+   ![Sidebar navigation](docs/screenshots/sidebar-navigation.png)
+
+3. **Open the Dashboard** to see the hero carousel, trending row, and your activity summary cards.
+
+   ![Dashboard hero and trending](docs/screenshots/dashboard-hero.png)
+   ![Dashboard activity summary](docs/screenshots/dashboard-activity.png)
+
+4. **Browse trending titles** and click any movie card to open its detail page.
+
+   ![Trending row on dashboard](docs/screenshots/dashboard-activity.png)
+
+5. **Movie detail page** shows the poster, trailer, rating, and an add-to-watchlist action.
+
+   ![Movie detail hero](docs/screenshots/movie-detail-hero.png)
+
+6. **Scroll for cast details** to see the primary cast tiles.
+
+   ![Movie detail cast section](docs/screenshots/movie-detail-cast.png)
+
+7. **Write a review** by selecting a rating, typing feedback, and submitting.
+
+   ![Reviews page](docs/screenshots/reviews-page.png)
+
+8. **Check your Watchlist** to see saved movies and quick stats.
+
+   ![Watchlist page](docs/screenshots/watchlist-page.png)
+
+9. **Account menu** lets you confirm your profile and sign out.
+
+   ![Account dropdown](docs/screenshots/account-menu.png)
+
+10. **Admin view** (admin login only) shows extra controls and management tabs.
+
+    ![Admin dashboard](docs/screenshots/admin-dashboard.png)
+    ![Admin panel movie management](docs/screenshots/admin-panel.png)
 
 ---
 
